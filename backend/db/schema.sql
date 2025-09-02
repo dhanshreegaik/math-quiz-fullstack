@@ -1,0 +1,23 @@
+CREATE DATABASE IF NOT EXISTS quiz_app;
+USE quiz_app;
+
+CREATE TABLE IF NOT EXISTS questions (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  category VARCHAR(50) NOT NULL,
+  question TEXT NOT NULL,
+  option_a VARCHAR(255) NOT NULL,
+  option_b VARCHAR(255) NOT NULL,
+  option_c VARCHAR(255) NOT NULL,
+  option_d VARCHAR(255) NOT NULL,
+  correct_option ENUM('a','b','c','d') NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS results (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  player_name VARCHAR(100) NOT NULL,
+  score INT NOT NULL,
+  total INT NOT NULL,
+  accuracy FLOAT NOT NULL,
+  duration_sec INT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
