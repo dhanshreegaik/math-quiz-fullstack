@@ -11,10 +11,9 @@
 ## 1) Start the backend
 cd backend
 
-npm start
+node server.js
 ```
 Backend runs at **http://localhost:5000**.
-
 ## 3) Start the frontend
 
 cd frontend
